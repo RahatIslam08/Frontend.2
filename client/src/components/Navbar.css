@@ -1,0 +1,67 @@
+/* FULL WIDTH NAVBAR */
+.navbar {
+  width: 100%;
+  height: 70px;
+  background-color: #faf6f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* CONTENT CONTAINER */
+.navbar-container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 2rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO LEFT */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+}
+
+/* LOGO IMAGE */
+.logo-image {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #007bff;
+}
+
+/* MENU RIGHT */
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navbar-link {
+  text-decoration: none;
+  color: #333;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.navbar-button {
+  background-color: #007bff;
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.navbar-button:hover {
+  background-color: #0056b3;
+}
